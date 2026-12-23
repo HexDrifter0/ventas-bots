@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HexDrifter — Discord Bots, Server Setup & Websites for Local Businesses</title>
+<meta name="description" content="Three things, done for you: custom Discord bots, Discord server setup and security, and websites for local businesses. Test the bot first and only pay if you like it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307060B'/%3E%3Ctext x='32' y='44' font-size='34' font-family='monospace' font-weight='700' fill='%238B6CF0' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="HexDrifter home">
+      <span class="brand-mark" aria-hidden="true">H</span>
+      <span class="brand-name">HexDrifter</span>
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#bots">Bots</a>
+      <a href="#servers">Servers</a>
+      <a href="#websites">Websites</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-small" href="#contact">Get a free quick demo</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO: three offers at a glance -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Done for you · No tech homework</p>
+      <h1>Your server and your website, handled.</h1>
+      <p class="lede">You bring the idea, I build the thing. Three ways I can take work off your plate:</p>
+
+      <div class="offer-tiles">
+        <a class="offer-tile" href="#bots">
+          <span class="offer-tile-tag">Bots</span>
+          <span class="offer-tile-title">Custom Discord bots</span>
+          <span class="offer-tile-result">Tickets, logging and anti-raid that run themselves — you test it first, pay after.</span>
+          <span class="offer-tile-price">from ~$20</span>
+          <span class="offer-tile-cta">Try the live demo ↓</span>
+        </a>
+        <a class="offer-tile" href="#servers">
+          <span class="offer-tile-tag">Servers</span>
+          <span class="offer-tile-title">Discord server setup</span>
+          <span class="offer-tile-result">An ordered, secure server that's ready to grow — channels, roles and permissions done right.</span>
+          <span class="offer-tile-price">from $10</span>
+          <span class="offer-tile-cta">See an example ↓</span>
+        </a>
+        <a class="offer-tile" href="#websites">
+          <span class="offer-tile-tag">Websites</span>
+          <span class="offer-tile-title">Websites for local businesses</span>
+          <span class="offer-tile-result">Show up properly on Google and turn searches into calls and customers.</span>
+          <span class="offer-tile-price">from €250</span>
+          <span class="offer-tile-cta">See what's included ↓</span>
+        </a>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">Get a free quick demo</a>
+      </div>
+      <ul class="hero-assurances">
+        <li><strong>See it before you commit.</strong> A quick demo or version first.</li>
+        <li><strong>Clear price up front.</strong> No surprise costs later.</li>
+        <li><strong>You do nothing technical.</strong> Tell me the idea, I handle the rest.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- BOTS: interactive demo -->
+  <section class="section" id="bots" aria-labelledby="bots-title">
+    <div class="wrap">
+      <p class="eyebrow eyebrow-section">01 · Custom Discord bots</p>
+      <h2 id="bots-title">A bot that does the boring work</h2>
+      <p class="section-sub">Commands, tickets, logging and anti-raid protection built around your server. Tap a command and see what your members would see — this is the short version of what you'd get.</p>
+
+      <div class="discord-mock" role="region" aria-label="Interactive demo of a custom Discord bot">
+        <div class="mock-topbar">
+          <span class="mock-window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="mock-channel"># <span id="mockChannel">help</span></span>
+          <span class="mock-badge">Live demo</span>
+        </div>
+        <div class="mock-body">
+          <div class="mock-commands" role="group" aria-label="Try a command">
+            <button type="button" class="cmd-btn is-active" data-command="help" aria-pressed="true">/help</button>
+            <button type="button" class="cmd-btn" data-command="ticket" aria-pressed="false">/ticket</button>
+            <button type="button" class="cmd-btn" data-command="log" aria-pressed="false">/log</button>
+            <button type="button" class="cmd-btn" data-command="setup" aria-pressed="false">/setup</button>
+          </div>
+          <div class="mock-chat" id="mockChat" aria-live="polite" aria-label="Bot responses">
+            <!-- rendered by script.js -->
+          </div>
+        </div>
+      </div>
+      <p class="demo-note">Your bot, your command names, your server's rules. Bots follow the simple rule: <strong>you test it first and only pay if you like it</strong> — and if you don't, you get your money back, no hard feelings.</p>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>Commands that answer for you</h3>
+          <p>Welcome messages, ranks, tickets, moderation helpers — members press one command instead of pinging you.</p>
+        </article>
+        <article class="card">
+          <h3>Security that stops raids early</h3>
+          <p>Anti-raid limits and suspicious-join flags, so one bad night doesn't erase months of work.</p>
+        </article>
+        <article class="card">
+          <h3>A bot that remembers</h3>
+          <p>With a database behind it, settings and tickets persist. Restart the bot and nothing resets.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVERS -->
+  <section class="section section-alt" id="servers" aria-labelledby="servers-title">
+    <div class="wrap">
+      <p class="eyebrow eyebrow-section">02 · Discord server setup</p>
+      <h2 id="servers-title">A server that looks serious from day one</h2>
+      <p class="section-sub">Structure, permissions, rules and bots — set up properly so you don't have to. You hand me the server (or a blank one), you get back a place that is ordered, safe and ready to grow.</p>
+
+      <div class="server-layout">
+        <div class="server-mock" role="img" aria-label="Example of a set-up Discord server: welcome, rules and general channels, voice lounge, and clean roles for admins, moderators and members">
+          <div class="server-mock-head">
+            <span class="mock-window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="server-mock-name">your-server</span>
+            <span class="mock-badge">Set up for you</span>
+          </div>
+          <div class="server-mock-body">
+            <div class="server-col">
+              <p class="server-col-title">Text channels</p>
+              <ul class="channel-list">
+                <li><span class="hash" aria-hidden="true">#</span> welcome</li>
+                <li><span class="hash" aria-hidden="true">#</span> rules</li>
+                <li><span class="hash" aria-hidden="true">#</span> announcements</li>
+                <li class="is-active"><span class="hash" aria-hidden="true">#</span> general</li>
+                <li><span class="hash" aria-hidden="true">#</span> introductions</li>
+                <li><span class="hash" aria-hidden="true">#</span> support</li>
+              </ul>
+              <p class="server-col-title">Voice</p>
+              <ul class="channel-list">
+                <li><span class="hash" aria-hidden="true">♪</span> Lounge</li>
+                <li><span class="hash" aria-hidden="true">♪</span> Gaming 1</li>
+              </ul>
+            </div>
+            <div class="server-col server-col-roles">
+              <p class="server-col-title">Roles, done right</p>
+              <ul class="role-list">
+                <li><span class="role-dot" style="background:#8b6cf0"></span> Admin <span class="role-note">full control</span></li>
+                <li><span class="role-dot" style="background:#4ade80"></span> Moderator <span class="role-note">kick, ban, warn</span></li>
+                <li><span class="role-dot" style="background:#f0b84a"></span> Member <span class="role-note">chat &amp; react</span></li>
+                <li><span class="role-dot" style="background:#6aa8f0"></span> Bots <span class="role-note">scoped permissions</span></li>
+              </ul>
+              <ul class="perm-list">
+                <li>No accidental @everyone pings</li>
+                <li>Logs only your mods can see</li>
+                <li>New joiners can't break things</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="server-copy">
+          <ul class="check-list">
+            <li><strong>Channels &amp; roles structured</strong> so new members instantly get where things are.</li>
+            <li><strong>Permissions done properly</strong> — the boring part that prevents 90% of disasters.</li>
+            <li><strong>Rules and welcome</strong> written clear and friendly, pinned where people actually read them.</li>
+            <li><strong>Bots configured and integrated</strong> — moderation, logging and welcome bots set up to work together.</li>
+            <li><strong>Anti-raid basics in place</strong> so a raid hits a wall instead of your whole history.</li>
+          </ul>
+          <p class="price-note">Server setup <strong>from $10</strong>; security hardening from $35. Final quote depends on the size and state of your server — message me and I'll tell you straight.</p>
+          <a class="btn btn-primary" href="#contact">Ask for a free server audit</a>
+          <p class="cta-fine">Not sure what's wrong with your current server? Send me the link — I'll look and tell you what I'd fix, free.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WEBSITES -->
+  <section class="section" id="websites" aria-labelledby="websites-title">
+    <div class="wrap">
+      <p class="eyebrow eyebrow-section">03 · Websites for local businesses</p>
+      <h2 id="websites-title">When people Google you, they find a business — not a dead end</h2>
+      <p class="section-sub">Most small businesses lose customers simply because their web is slow, outdated or nonexistent. I build fast, mobile-first websites for local businesses: hours, menu or services, map, reviews and a call button — so a search turns into a visit.</p>
+
+      <div class="web-layout">
+        <div class="phone-mock" role="img" aria-label="Example mobile website for a local business showing name, opening hours, menu button and call button">
+          <div class="phone-notch" aria-hidden="true"></div>
+          <p class="phone-biz">Your Business</p>
+          <p class="phone-tag">Open today · 9:00–20:00</p>
+          <div class="phone-rows" aria-hidden="true">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="phone-actions" aria-hidden="true">
+            <span class="phone-btn phone-btn-primary">Call now</span>
+            <span class="phone-btn">How to get here</span>
+          </div>
+          <p class="phone-foot">★★★★★ · from Google reviews</p>
+        </div>
+
+        <div class="web-copy">
+          <ul class="check-list">
+            <li><strong>Fast on mobile</strong> — most of your customers find you on their phone.</li>
+            <li><strong>Hours, menu/services, map and photos</strong> in the places people actually look.</li>
+            <li><strong>Call and WhatsApp buttons</strong> where a thumb can reach them.</li>
+            <li><strong>Google Business profile help</strong> so your hours and reviews are right on Maps too.</li>
+            <li><strong>You see a demo of your site first</strong>, and we agree a fixed quote before starting. Your domain stays yours.</li>
+          </ul>
+
+          <article class="kit-card">
+            <h3>Optional add-on: mini brand kit</h3>
+            <p>If your business uses the same logo snapped from a photo everywhere, I can add a small brand kit: logo in SVG + PNG, favicon, a clean 4-colour palette and fonts, plus profile sizes for social media. Add it on if you need it — just ask me.</p>
+          </article>
+
+          <p class="price-note">One-page websites <strong>from €250</strong>; fuller sites (up to 4 sections) <strong>from €380</strong>. Optional upkeep about €20/month. Exact quote depends on the business — message me and I'll confirm it before anything starts.</p>
+          <a class="btn btn-primary" href="#contact">Ask about a website for your business</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS (common) -->
+  <section class="section section-alt" id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works — same for all three</h2>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num" aria-hidden="true">1</span>
+          <div>
+            <h3>Tell me what you need</h3>
+            <p>A bot idea, a messy server, or a business with no website. A few sentences is enough — I ask the quick questions.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">2</span>
+          <div>
+            <h3>I show you a version first</h3>
+            <p>A quick bot demo, an audit of your server, or a demo of your future website. You see the shape of it before committing.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">3</span>
+          <div>
+            <h3>You try it and tell me changes</h3>
+            <p>Test the bot in your server, click through the website demo, walk through the server structure. Tell me what to adjust.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">4</span>
+          <div>
+            <h3>Clear terms, no surprises</h3>
+            <p>Bots: you pay only after testing, money back if you're not happy. Servers and websites: scope and price agreed in writing before work starts, you see the demo first.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section" id="pricing" aria-labelledby="pricing-title">
+    <div class="wrap">
+      <h2 id="pricing-title">Pricing, plainly</h2>
+      <p class="section-sub">Bots have the clearest prices because they're the most common request. Everything else gets a straight quote before we start — message me and I'll tell you.</p>
+
+      <h3 class="price-group-title">Custom Discord bots</h3>
+      <div class="price-grid">
+        <article class="price-card">
+          <h3>Essential</h3>
+          <p class="price">from <span class="amount">~$20</span></p>
+          <p class="price-for">A small bot that covers the basics.</p>
+          <ul>
+            <li>Up to 5 custom commands</li>
+            <li>Basic setup help</li>
+            <li>Ready in a few days</li>
+            <li>Test it first, pay after</li>
+          </ul>
+          <a class="btn btn-ghost btn-block" href="#contact">Start with a small bot</a>
+        </article>
+        <article class="price-card price-card-featured">
+          <p class="price-flag">Most chosen</p>
+          <h3>Recommended</h3>
+          <p class="price">from <span class="amount">~$40</span></p>
+          <p class="price-for">For servers that want a bot with memory.</p>
+          <ul>
+            <li>Up to 12 custom commands</li>
+            <li>Database (settings, tickets, levels persist)</li>
+            <li>Config command included</li>
+            <li>Basic logging</li>
+            <li>Test it first, pay after</li>
+          </ul>
+          <a class="btn btn-primary btn-block" href="#contact">Start with Recommended</a>
+        </article>
+        <article class="price-card">
+          <h3>Complete</h3>
+          <p class="price">from <span class="amount">$80+</span></p>
+          <p class="price-for">Bigger systems, serious servers.</p>
+          <ul>
+            <li>Security logging and anti-raid</li>
+            <li>Dashboards or APIs on request</li>
+            <li>Built around your rules</li>
+            <li>Test it first, pay after</li>
+          </ul>
+          <a class="btn btn-ghost btn-block" href="#contact">Talk about Complete</a>
+        </article>
+      </div>
+      <p class="money-back"><strong>Bots come with a simple promise:</strong> not happy with it? You get your money back, no hard feelings. First 3 bot clients also get 20% off as a launch offer.</p>
+
+      <h3 class="price-group-title">Servers &amp; websites</h3>
+      <div class="price-grid price-grid-two">
+        <article class="price-card">
+          <h3>Discord server setup</h3>
+          <p class="price">from <span class="amount">$10</span></p>
+          <p class="price-for">Structure, roles, permissions and bots configured.</p>
+          <ul>
+            <li>Security hardening from $35</li>
+            <li>Rescue cleanup from $35 if you've been raided</li>
+            <li>Final quote depends on server size</li>
+            <li>Free initial audit</li>
+          </ul>
+          <a class="btn btn-ghost btn-block" href="#contact">Audit my server</a>
+        </article>
+        <article class="price-card">
+          <h3>Websites for local businesses</h3>
+          <p class="price">from <span class="amount">€250</span></p>
+          <p class="price-for">One-page starter site. Fuller sites from €380.</p>
+          <ul>
+            <li>Mobile-first, hours/map/call button</li>
+            <li>Google profile help included</li>
+            <li>Optional upkeep ~€20/month</li>
+            <li>Mini brand kit available as an add-on — ask me</li>
+          </ul>
+          <a class="btn btn-ghost btn-block" href="#contact">Ask about a website</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap wrap-narrow">
+      <h2 id="faq-title">Fair questions</h2>
+      <div class="faq-list">
+        <details>
+          <summary>What if I don't like the bot?</summary>
+          <p>You test it before paying, so there are no surprises. And if it still isn't right, you get your money back — no hard feelings. Servers and websites work on agreed terms up front, and you see a demo first.</p>
+        </details>
+        <details>
+          <summary>What do you need from me to start?</summary>
+          <p>Just the idea. For a bot: a sentence about what it should do. For a server: a link and an invite (or admin access once we agree). For a website: your business name, hours and what you want people to do when they find you.</p>
+        </details>
+        <details>
+          <summary>How long does each thing take?</summary>
+          <p>Small bots: a few days. Medium bots with a database: about a week. Server setups are usually quick once I have access. Websites depend on size — I'll give you a timeline with your quote.</p>
+        </details>
+        <details>
+          <summary>Do I need to know anything technical?</summary>
+          <p>No. That's the point. Describe the problem in your own words and I handle the rest — code, settings, permissions and setup.</p>
+        </details>
+        <details>
+          <summary>Can I ask for changes?</summary>
+          <p>Yes. Trying it and giving feedback is part of the process for all three services. Tell me what feels off and I'll adjust it.</p>
+        </details>
+        <details>
+          <summary>For websites: do I own my domain and site?</summary>
+          <p>Yes — the domain is registered in your name. The site is built to be yours, and optional upkeep (about €20/month) only covers updates and small changes if you want help staying current.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="section cta-section" id="contact" aria-labelledby="cta-title">
+    <div class="wrap wrap-narrow cta-inner">
+      <h2 id="cta-title">Tell me what you need. I'll show you a version first.</h2>
+      <p>Message <strong class="handle">HexDrifter</strong> on Discord with your bot idea, your server link, or your business — even one sentence is enough. You'll see a demo or a straight quote before you commit to anything.</p>
+      <a class="btn btn-primary btn-large" href="https://discord.com/" rel="noopener">Message HexDrifter on Discord</a>
+      <p class="cta-fine">Typical reply: same day. Bots from ~$20 · servers from $10 · websites from €250.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><span class="brand-mark brand-mark-small" aria-hidden="true">H</span> HexDrifter — bots, servers &amp; websites</p>
+    <p class="footer-note">See it first. No surprises.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
