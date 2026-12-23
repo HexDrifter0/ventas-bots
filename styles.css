@@ -252,6 +252,13 @@ a:hover { color: var(--accent-hover); }
 .faq-list details[open] { border-color: var(--line-strong); }
 .faq-list summary::after { transition: transform 0.18s ease-out; }
 .faq-list details[open] summary::after { transform: rotate(45deg); }
+.site-nav a[aria-current="page"] { color: var(--accent-hover); background: var(--accent-dim); }
+.hero-page { padding: 60px 0 44px; }
+.includes-title { margin-top: 44px; }
+.includes-list { margin-top: 18px; }
+.demo-link-card { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: space-between; background: #fff; border: 1px solid var(--line-strong); border-radius: 14px; padding: 22px 24px; box-shadow: var(--shadow-sm); }
+.demo-link-card p { margin: 0; flex: 1 1 260px; color: var(--text-dim); }
+.demo-link-card strong { color: var(--text); }
 .section { padding: 76px 0; }
 .section-alt { background: var(--bg-alt); border-block: 1px solid var(--line); }
 .section-sub { color: var(--text-dim); max-width: 65ch; margin-top: 14px; }

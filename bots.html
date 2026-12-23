@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Custom Discord Bots — HexDrifter</title>
+<meta name="description" content="Custom Discord bots with tickets, logging and anti-raid protection. Try the live demo, test yours first and only pay if you like it.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="512x512" href="assets/favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="192x192" href="assets/favicon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="HexDrifter — home">
+      <img class="brand-logo-full" src="assets/logo-full.svg" alt="" width="463" height="120">
+      <img class="brand-logo-symbol" src="assets/logo-symbol.svg" alt="" width="100" height="100">
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="bots.html" aria-current="page">Bots</a>
+      <a href="servers.html">Servers</a>
+      <a href="websites.html">Websites</a>
+    </nav>
+    <a class="btn btn-small" href="#demo">Get a free quick demo</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero hero-page" id="top">
+    <div class="wrap hero-inner">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Custom Discord bots</p>
+      <h1>A bot that does the <span class="grad-word">boring work</span> for you.</h1>
+      <p class="lede">Commands, tickets, logging and anti-raid protection built around your server — you test it first and only pay if you like it.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">Get a free quick demo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTS: interactive demo -->
+  <section class="section" id="demo" aria-labelledby="bots-title">
+    <div class="wrap">
+      <p class="eyebrow eyebrow-section">01 · Custom Discord bots</p>
+      <h2 id="bots-title">Try the live demo</h2>
+      <p class="section-sub">Commands, tickets, logging and anti-raid protection built around your server. Tap a command and see what your members would see — this is the short version of what you'd get.</p>
+
+      <div class="browser-frame">
+        <div class="browser-bar" aria-hidden="true">
+          <span class="browser-dots"><i></i><i></i><i></i></span>
+          <span class="browser-url">discord.com/channels/your-server</span>
+          <span class="browser-spacer"></span>
+        </div>
+      <div class="discord-mock" role="region" aria-label="Interactive demo of a custom Discord bot">
+        <div class="mock-topbar">
+          <span class="mock-window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="mock-channel"># <span id="mockChannel">help</span></span>
+          <span class="mock-badge">Live demo</span>
+        </div>
+        <div class="mock-body">
+          <div class="mock-commands" role="group" aria-label="Try a command">
+            <button type="button" class="cmd-btn is-active" data-command="help" aria-pressed="true">/help</button>
+            <button type="button" class="cmd-btn" data-command="ticket" aria-pressed="false">/ticket</button>
+            <button type="button" class="cmd-btn" data-command="log" aria-pressed="false">/log</button>
+            <button type="button" class="cmd-btn" data-command="setup" aria-pressed="false">/setup</button>
+          </div>
+          <div class="mock-chat" id="mockChat" aria-live="polite" aria-label="Bot responses">
+            <!-- rendered by script.js -->
+          </div>
+        </div>
+      </div>
+      </div>
+      <p class="demo-note">Your bot, your command names, your server's rules. Bots follow the simple rule: <strong>you test it first and only pay if you like it</strong> — and if you don't, you get your money back, no hard feelings.</p>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>Commands that answer for you</h3>
+          <p>Welcome messages, ranks, tickets, moderation helpers — members press one command instead of pinging you.</p>
+        </article>
+        <article class="card">
+          <h3>Security that stops raids early</h3>
+          <p>Anti-raid limits and suspicious-join flags, so one bad night doesn't erase months of work.</p>
+        </article>
+        <article class="card">
+          <h3>A bot that remembers</h3>
+          <p>With a database behind it, settings and tickets persist. Restart the bot and nothing resets.</p>
+        </article>
+      </div>
+      
+      <h3 class="includes-title">What's included</h3>
+      <ul class="check-list includes-list">
+        <li><strong>Support tickets</strong> — private channels your members open when they need help.</li>
+        <li><strong>Activity logging</strong> — joins, leaves, deletions and moderation in one place.</li>
+        <li><strong>Anti-raid protection</strong> — limits and flags that stop a raid early.</li>
+        <li><strong>Database</strong> — settings, tickets and levels persist between restarts.</li>
+        <li><strong>Config command</strong> — change settings from Discord, no restart needed.</li>
+      </ul>
+    </div>
+  </section>
+
+
+  <section class="section section-alt" aria-labelledby="bot-pricing-title">
+    <div class="wrap">
+      <h2 id="bot-pricing-title">Bot pricing, plainly</h2>
+      <p class="section-sub">Straight prices, no surprise costs later. Every bot follows the same rule: you test it first and only pay if you like it.</p>
+      <h3 class="price-group-title">Custom Discord bots</h3>
+      <div class="price-grid">
+        <article class="price-card">
+          <h3>Essential</h3>
+          <p class="price">from <span class="amount">~$20</span></p>
+          <p class="price-for">A small bot that covers the basics.</p>
+          <ul>
+            <li>Up to 5 custom commands</li>
+            <li>Basic setup help</li>
+            <li>Ready in a few days</li>
+            <li>Test it first, pay after</li>
+          </ul>
+          <a class="btn btn-ghost btn-block" href="#contact">Start with a small bot</a>
+        </article>
+        <article class="price-card price-card-featured">
+          <p class="price-flag">Most chosen</p>
+          <h3>Recommended</h3>
+          <p class="price">from <span class="amount">~$40</span></p>
+          <p class="price-for">For servers that want a bot with memory.</p>
+          <ul>
+            <li>Up to 12 custom commands</li>
+            <li>Database (settings, tickets, levels persist)</li>
+            <li>Config command included</li>
+            <li>Basic logging</li>
+            <li>Test it first, pay after</li>
+          </ul>
+          <a class="btn btn-primary btn-block" href="#contact">Start with Recommended</a>
+        </article>
+        <article class="price-card">
+          <h3>Complete</h3>
+          <p class="price">from <span class="amount">$80+</span></p>
+          <p class="price-for">Bigger systems, serious servers.</p>
+          <ul>
+            <li>Security logging and anti-raid</li>
+            <li>Dashboards or APIs on request</li>
+            <li>Built around your rules</li>
+            <li>Test it first, pay after</li>
+          </ul>
+          <a class="btn btn-ghost btn-block" href="#contact">Talk about Complete</a>
+        </article>
+      </div>
+      <p class="money-back"><strong>Bots come with a simple promise:</strong> not happy with it? You get your money back, no hard feelings. First 3 bot clients also get 20% off as a launch offer.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" aria-labelledby="faq-title">
+    <div class="wrap wrap-narrow">
+      <h2 id="faq-title">Bot questions, answered</h2>
+      <div class="faq-list">
+        <details>
+          <summary>What if I don't like the bot?</summary>
+          <p>You test it before paying, so there are no surprises. And if it still isn't right, you get your money back — no hard feelings. Servers and websites work on agreed terms up front, and you see a demo first.</p>
+        </details>
+        <details>
+          <summary>How long does each thing take?</summary>
+          <p>Small bots: a few days. Medium bots with a database: about a week. Server setups are usually quick once I have access. Websites depend on size — I'll give you a timeline with your quote.</p>
+        </details>
+        <details>
+          <summary>Do I need to know anything technical?</summary>
+          <p>No. That's the point. Describe the problem in your own words and I handle the rest — code, settings, permissions and setup.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- FINAL CTA -->
+  <section class="section cta-section" id="contact" aria-labelledby="cta-title">
+    <div class="wrap wrap-narrow cta-inner">
+      <h2 id="cta-title">Tell me what you need. I'll show you a version first.</h2>
+      <p>Message <strong class="handle">HexDrifter</strong> on Discord with your bot idea, your server link, or your business — even one sentence is enough. You'll see a demo or a straight quote before you commit to anything.</p>
+      <a class="btn btn-primary btn-large" href="https://discord.com/" rel="noopener">Message HexDrifter on Discord</a>
+      <p class="cta-fine">Typical reply: same day. Bots from ~$20 · servers from $10 · websites from €250.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><img class="footer-logo" src="assets/logo-symbol.svg" alt="" width="24" height="24"> HexDrifter — bots, servers &amp; websites</p>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="bots.html">Bots</a>
+      <a href="servers.html">Servers</a>
+      <a href="websites.html">Websites</a>
+    </nav>
+    <p class="footer-note">See it first. No surprises.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
