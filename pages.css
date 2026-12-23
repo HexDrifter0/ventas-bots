@@ -149,6 +149,10 @@ body.service-page .discord-mock {
   border-color: var(--line);
   box-shadow: none;
   border-radius: 0 0 18px 18px;
+  max-width: none;
+}
+@media (max-width: 719px) {
+  body.service-page .mock-commands { flex-wrap: wrap; overflow-x: visible; }
 }
 body.service-page .mock-topbar { background: #10101a; border-bottom-color: var(--line); }
 body.service-page .mock-window-dots i { background: rgba(255, 255, 255, 0.16); }
