@@ -1,0 +1,287 @@
+/* Service-page styles for bots.html, servers.html and websites.html.
+   Loaded after styles.css and linked only from those three pages.
+   Every selector is scoped to body.service-page, so index.html (body.home),
+   styles.css and script.js behavior are unaffected. Markup, copy, prices,
+   links and interactive-demo hooks are unchanged; this file only restyles. */
+
+body.service-page {
+  --bg: #0a0a10;
+  --bg-alt: #0d0d16;
+  --surface: #12121c;
+  --surface-2: rgba(139, 115, 255, 0.16);
+  --line: rgba(205, 196, 255, 0.14);
+  --line-strong: rgba(205, 196, 255, 0.27);
+  --text: #f1effa;
+  --text-dim: #aaa5c3;
+  --accent: #6d4bd8;
+  --accent-hover: #7c5cff;
+  --accent-soft: #c4b5fd;
+  --accent-dim: rgba(139, 115, 255, 0.16);
+  --good: #34d399;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 12px 32px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 2px 4px rgba(0, 0, 0, 0.4), 0 24px 48px -12px rgba(0, 0, 0, 0.5);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  background: var(--bg);
+  color: var(--text);
+}
+
+body.service-page :focus-visible { outline-color: #c0b3ff; }
+
+/* ---------- Header / footer / mobile nav (dark, like the homepage) ---------- */
+body.service-page .site-header {
+  background: rgba(8, 8, 13, 0.78);
+  border-bottom-color: var(--line);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+body.service-page .site-header.is-scrolled { box-shadow: 0 14px 34px -14px rgba(0, 0, 0, 0.55); }
+body.service-page .brand-logo-full { display: none; }
+body.service-page .brand-logo-symbol { display: block; }
+body.service-page .site-nav a { color: var(--text-dim); }
+body.service-page .site-nav a:hover { color: #fff; background: rgba(255, 255, 255, 0.06); }
+body.service-page .site-nav a[aria-current="page"] {
+  color: #fff;
+  background: rgba(139, 115, 255, 0.18);
+}
+body.service-page .menu-toggle { background: transparent; border-color: rgba(255, 255, 255, 0.28); }
+body.service-page .menu-toggle span { background: #fff; }
+body.service-page .mobile-nav {
+  background: #0d0d15;
+  border-bottom-color: var(--line);
+  box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.6);
+}
+body.service-page .mobile-nav a { color: var(--text); border-bottom-color: var(--line); }
+body.service-page .mobile-nav a[aria-current="page"] { color: var(--accent-soft); }
+body.service-page .site-footer { background: #08080d; border-top-color: var(--line); color: var(--text-dim); }
+body.service-page .footer-nav a { color: var(--text-dim); }
+body.service-page .footer-nav a:hover { color: #fff; }
+
+/* ---------- Buttons: pills, solid on dark ---------- */
+body.service-page .btn { border-radius: 999px; }
+body.service-page .btn-primary { background: var(--accent); color: #fff; }
+body.service-page .btn-primary:hover { background: var(--accent-hover); color: #fff; }
+body.service-page .btn-ghost {
+  background: rgba(139, 115, 255, 0.16);
+  color: #d9ccff;
+  border-color: rgba(139, 115, 255, 0.45);
+}
+body.service-page .btn-ghost:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* ---------- Hero: dark, huge, centred ---------- */
+body.service-page .hero {
+  padding: clamp(84px, 13vh, 128px) 0 clamp(64px, 10vh, 96px);
+  background:
+    radial-gradient(880px 520px at 50% -12%, rgba(109, 75, 216, 0.28), transparent 62%),
+    radial-gradient(560px 360px at 88% 8%, rgba(103, 232, 249, 0.09), transparent 65%),
+    linear-gradient(180deg, #0d0d16 0%, var(--bg) 82%);
+}
+body.service-page .hero::before {
+  background:
+    radial-gradient(620px 380px at 18% -40px, rgba(143, 115, 255, 0.18), transparent 70%),
+    radial-gradient(480px 300px at 86% -20px, rgba(103, 232, 249, 0.09), transparent 70%);
+}
+body.service-page .hero::after {
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.05) 1px, transparent 1.2px);
+  -webkit-mask-image: linear-gradient(to bottom, black 0%, transparent 46%);
+  mask-image: linear-gradient(to bottom, black 0%, transparent 46%);
+}
+body.service-page .hero-inner { text-align: center; max-width: 900px; margin-inline: auto; }
+body.service-page .hero h1 {
+  font-size: clamp(2.6rem, 6.5vw, 4.8rem);
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+  color: #fff;
+  max-width: none;
+  margin-inline: auto;
+}
+body.service-page .grad-word {
+  background: linear-gradient(92deg, #a78bfa 0%, #818cf8 55%, #67e8f9 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+body.service-page .eyebrow { color: var(--accent-soft); }
+body.service-page .eyebrow .dot { background: #34d399; }
+body.service-page .lede { margin-inline: auto; color: var(--text-dim); }
+body.service-page .hero-actions { justify-content: center; }
+body.service-page .cta-micro { color: #8f8aa6; }
+body.service-page .cta-fine { color: #8f8aa6; }
+
+/* ---------- Sections, headings, lists ---------- */
+body.service-page .section { padding: clamp(76px, 12vh, 128px) 0; }
+body.service-page .section-alt { background: transparent; border-top-color: var(--line); border-bottom-color: var(--line); }
+body.service-page h2 { color: #fff; font-size: clamp(1.9rem, 4.5vw, 2.9rem); }
+body.service-page h3 { color: #fff; }
+body.service-page .section-sub,
+body.service-page .price-note,
+body.service-page .demo-note { color: var(--text-dim); }
+body.service-page .check-list li { color: var(--text-dim); }
+body.service-page .check-list li strong { color: #fff; }
+body.service-page .check-list li::before { color: var(--accent-soft); }
+
+/* ---------- Generic cards ---------- */
+body.service-page .card {
+  background: linear-gradient(160deg, rgba(139, 115, 255, 0.07), rgba(255, 255, 255, 0.02) 55%, var(--surface) 80%);
+  border-color: var(--line);
+  box-shadow: none;
+}
+body.service-page .card p { color: var(--text-dim); }
+body.service-page .for-who::before { color: var(--accent-soft); }
+
+/* ---------- Bots demo frame + Discord mock (dark) ---------- */
+body.service-page .browser-frame {
+  background: #0e0e17;
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-lg);
+}
+body.service-page .browser-bar { background: #12121e; border-bottom-color: var(--line); }
+body.service-page .browser-dots i { background: rgba(255, 255, 255, 0.16); }
+body.service-page .browser-dots i:nth-child(1) { background: rgba(232, 118, 110, 0.75); }
+body.service-page .browser-dots i:nth-child(2) { background: rgba(240, 200, 120, 0.75); }
+body.service-page .browser-dots i:nth-child(3) { background: rgba(110, 220, 160, 0.7); }
+body.service-page .browser-url {
+  background: #1a1a28;
+  border-color: var(--line);
+  color: var(--text-dim);
+}
+body.service-page .discord-mock {
+  background: #161622;
+  border-color: var(--line);
+  box-shadow: none;
+  border-radius: 0 0 18px 18px;
+}
+body.service-page .mock-topbar { background: #10101a; border-bottom-color: var(--line); }
+body.service-page .mock-window-dots i { background: rgba(255, 255, 255, 0.16); }
+body.service-page .mock-window-dots i:nth-child(1) { background: rgba(232, 118, 110, 0.8); }
+body.service-page .mock-window-dots i:nth-child(2) { background: rgba(240, 200, 120, 0.8); }
+body.service-page .mock-window-dots i:nth-child(3) { background: rgba(110, 220, 160, 0.75); }
+body.service-page .mock-channel { color: var(--text); }
+body.service-page .mock-badge {
+  color: var(--accent-soft);
+  border-color: rgba(139, 115, 255, 0.45);
+  background: rgba(139, 115, 255, 0.16);
+  font-variant-numeric: tabular-nums;
+}
+body.service-page .cmd-btn {
+  background: #1c1c2b;
+  border-color: var(--line-strong);
+  color: var(--text-dim);
+}
+body.service-page .cmd-btn:hover { border-color: var(--accent); color: #fff; }
+body.service-page .cmd-btn.is-active { background: var(--accent); border-color: var(--accent); color: #fff; }
+body.service-page .msg-avatar-user { background: #262636; color: #d8d4ea; }
+body.service-page .msg-avatar-bot { background: rgba(139, 115, 255, 0.16); color: var(--accent-soft); border-color: rgba(139, 115, 255, 0.5); }
+body.service-page .msg-author.bot { color: var(--accent-soft); }
+body.service-page .msg-author.user { color: var(--text); }
+body.service-page .msg-time { color: #8f8aa6; }
+body.service-page .msg-body { color: #cfcbdf; }
+body.service-page .msg-body code { background: #262636; color: var(--accent-soft); }
+body.service-page .msg-embed {
+  background: #1d1d2b;
+  border-color: var(--line-strong);
+  border-left-color: var(--accent);
+  color: var(--text-dim);
+}
+body.service-page .msg-embed strong { color: #fff; }
+body.service-page .msg-embed .embed-row span:first-child { color: #8f8aa6; }
+body.service-page .typing { color: #8f8aa6; }
+body.service-page .typing-dots i { background: #8f8aa6; }
+
+/* ---------- Servers mock (dark) ---------- */
+body.service-page .server-mock {
+  background: #12121c;
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-lg);
+}
+body.service-page .server-mock-head { background: #171724; border-bottom-color: var(--line); }
+body.service-page .server-mock-name { color: var(--text); }
+body.service-page .server-col-title { color: #8f8aa6; }
+body.service-page .channel-list li { color: var(--text-dim); }
+body.service-page .channel-list li.is-active {
+  background: rgba(139, 115, 255, 0.14);
+  color: #fff;
+  box-shadow: none;
+}
+body.service-page .channel-list .hash { color: var(--accent-soft); }
+body.service-page .role-list li { color: #d9d6ea; }
+body.service-page .role-note { color: #8f8aa6; }
+body.service-page .perm-list { border-top-color: var(--line); }
+body.service-page .perm-list li { color: var(--text-dim); }
+body.service-page .perm-list li::before { color: #3ecf8e; }
+
+/* ---------- Websites phone mock + kit card (dark) ---------- */
+body.service-page .phone-mock {
+  background: #13131e;
+  border-color: var(--line-strong);
+  box-shadow: var(--shadow-lg);
+}
+body.service-page .phone-notch { background: rgba(255, 255, 255, 0.16); }
+body.service-page .phone-biz { color: #fff; }
+body.service-page .phone-tag { color: var(--text-dim); }
+body.service-page .phone-rows span { background: rgba(255, 255, 255, 0.07); border-color: var(--line); }
+body.service-page .phone-btn {
+  background: #1b1b29;
+  border-color: var(--line-strong);
+  color: var(--text);
+}
+body.service-page .phone-btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+body.service-page .phone-foot { color: #8f8aa6; }
+body.service-page .kit-card {
+  background: rgba(109, 75, 216, 0.10);
+  border-color: rgba(139, 115, 255, 0.55);
+}
+body.service-page .kit-card p { color: var(--text-dim); }
+
+/* ---------- Pricing (dark glass) ---------- */
+body.service-page .price-group-title { color: var(--accent-soft); }
+body.service-page .price-card {
+  background: linear-gradient(160deg, rgba(139, 115, 255, 0.06), rgba(255, 255, 255, 0.02) 55%, var(--surface) 82%);
+  border-color: var(--line);
+  box-shadow: none;
+}
+body.service-page .price-card-featured {
+  background: linear-gradient(#171724, #171724) padding-box, linear-gradient(140deg, #8f73ff, #4c1d95) border-box;
+  box-shadow: var(--shadow-lg);
+}
+body.service-page .price { color: var(--text-dim); }
+body.service-page .price .amount { color: #fff; }
+body.service-page .price-for { color: var(--text-dim); }
+body.service-page .price-card ul { color: var(--text-dim); }
+body.service-page .price-card ul li::before { color: var(--accent-soft); }
+body.service-page .demo-link-card {
+  background: var(--surface);
+  border-color: var(--line-strong);
+  box-shadow: none;
+}
+body.service-page .demo-link-card p { color: var(--text-dim); }
+body.service-page .demo-link-card strong { color: #fff; }
+body.service-page .money-back { color: var(--text-dim); border-left-color: rgba(139, 115, 255, 0.55); }
+body.service-page .money-back strong { color: #fff; }
+
+/* ---------- FAQ / CTA (dark) ---------- */
+body.service-page .faq-list details {
+  background: var(--surface);
+  border-color: var(--line);
+  box-shadow: none;
+}
+body.service-page .faq-list summary { color: var(--text); }
+body.service-page .faq-list summary:hover { color: #fff; }
+body.service-page .faq-list summary::after { color: var(--accent-soft); }
+body.service-page .faq-list details[open] { border-color: rgba(139, 115, 255, 0.45); }
+body.service-page .faq-list details p { color: var(--text-dim); }
+body.service-page .cta-section { border-top-color: var(--line); }
+body.service-page .cta-inner {
+  background: linear-gradient(180deg, rgba(109, 75, 216, 0.20), rgba(255, 255, 255, 0.03));
+  border: 1px solid rgba(205, 196, 255, 0.18);
+  box-shadow: none;
+}
+body.service-page .cta-inner p { color: var(--text-dim); }
+body.service-page .cta-inner .handle { color: #fff; }
+body.service-page .cta-inner .cta-fine { color: var(--text-dim); }
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  body.service-page .btn:hover,
+  body.service-page .cmd-btn:hover { transform: none; }
+  body.service-page .price-card-featured { transform: none; }
+}
