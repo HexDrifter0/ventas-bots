@@ -97,6 +97,9 @@ a:hover { color: var(--accent-hover); }
 }
 .brand-mark-small { width: 24px; height: 24px; font-size: 0.8rem; border-radius: 6px; vertical-align: -6px; margin-right: 4px; }
 .brand-name { font-family: var(--font-head); font-weight: 600; font-size: 1.05rem; }
+.brand-logo-full { display: block; height: 34px; width: auto; }
+.brand-logo-symbol { display: none; height: 34px; width: 34px; }
+.footer-logo { height: 24px; width: 24px; vertical-align: -6px; margin-right: 6px; }
 .site-nav { display: none; gap: 4px; margin-left: auto; }
 .site-nav a {
   color: var(--text-dim);
@@ -617,6 +620,8 @@ a:hover { color: var(--accent-hover); }
   .price-card-featured { transform: translateY(-10px); }
 }
 @media (max-width: 719px) {
+  .brand-logo-full { display: none; }
+  .brand-logo-symbol { display: block; }
   .header-inner { flex-wrap: nowrap; gap: 12px; }
   .header-inner .btn { margin-left: auto; padding: 10px 14px; font-size: 0.88rem; white-space: nowrap; }
   .brand-name { font-size: 1rem; }
