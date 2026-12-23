@@ -128,3 +128,14 @@
 
   render("help");
 })();
+
+/* Header shadow once the page is scrolled */
+(function () {
+  var header = document.querySelector(".site-header");
+  if (!header) return;
+  function onScroll() {
+    header.classList.toggle("is-scrolled", window.scrollY > 8);
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+})();
