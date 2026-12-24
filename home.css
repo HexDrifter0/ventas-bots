@@ -473,9 +473,8 @@ body.home .home-marquee {
 body.home .home-marquee-track {
   display: flex;
   width: max-content;
-  animation: home-marquee-scroll 32s linear infinite;
+  animation: home-marquee-scroll 42s linear infinite;
 }
-body.home .home-marquee:hover .home-marquee-track { animation-play-state: paused; }
 @keyframes home-marquee-scroll {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
@@ -483,9 +482,8 @@ body.home .home-marquee:hover .home-marquee-track { animation-play-state: paused
 body.home .home-marquee-list {
   display: flex;
   align-items: center;
-  gap: 40px;
   margin: 0;
-  padding: 0 40px 0 0;
+  padding: 0;
   list-style: none;
   flex: none;
 }
@@ -498,15 +496,24 @@ body.home .home-marquee-list li {
   white-space: nowrap;
   display: inline-flex;
   align-items: center;
-  gap: 40px;
+  gap: 10px;
+  padding-right: 44px;
 }
 body.home .home-marquee-list li::after {
   content: "";
   width: 7px;
   height: 7px;
+  margin-left: 34px;
   background: var(--home-accent);
   transform: rotate(45deg);
   flex: none;
+}
+body.home .stack-icon {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  fill: currentColor;
+  opacity: 0.75;
 }
 
 /* ---------- Selected work ---------- */
